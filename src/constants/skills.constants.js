@@ -1,45 +1,87 @@
 export const SKILLS = {
   security: [
-    "OWASP",
+    "Application Security (AppSec)",
+    "Vulnerability Management",
+    "Software Supply Chain Security",
     "SAST",
     "DAST",
-    "Burp Suite",
-    "Metasploit",
-    "SIEM",
-    "Incident Response",
+    "IAST",
+    "SCA",
+    "OWASP Top 10",
+    "OWASP LLM Top 10",
+    "CVE & CVSS",
+    "Secure SDLC",
+    "Security Policy Enforcement",
     "Risk Assessment",
-    "Network Security",
-    "Log Analysis"
+    "Secure Coding"
   ],
-  programming: ["Python", "JavaScript", "C++", "Java", "SQL"],
+  devSecOps: [
+    "CI/CD Security",
+    "GitHub Advanced Security (GHAS)",
+    "GitHub Enterprise",
+    "Dependabot",
+    "Black Duck SCA",
+    "Fortify",
+    "Nucleus",
+    "Dependency Management",
+    "EOL Policy Management",
+    "Security Tool Integration",
+    "Vulnerability Remediation"
+  ],
+  artificialIntelligence: [
+    "LLM & AI Security",
+    "Model Context Protocol (MCP)",
+    "AI-Driven Security Automation",
+    "AI Agents",
+    "Claude Code",
+    "Prompt Engineering",
+    "AI-Assisted Security Workflows"
+  ],
+  programming: [
+    "Python",
+    "JavaScript",
+    "Java",
+    "C++",
+    "SQL",
+    "Bash"
+  ],
+  cloudAndInfrastructure: [
+    "AWS",
+    "Git",
+    "Linux",
+    "macOS",
+    "Windows",
+    "Artifactory"
+  ],
   webDevelopment: [
     "React.js",
     "Node.js",
     "AngularJS",
     "Express.js",
+    "REST APIs",
     "HTML5",
     "Redux",
-    "Ant Design",
-    "Three.js"
-  ],
-  toolsPlatforms: [
-    "AWS",
-    "Splunk",
-    "Wireshark",
-    "Git",
-    "Linux",
-    "Ubuntu",
-    "Windows",
     "MongoDB",
     "MySQL",
     "Firebase"
   ],
+  toolsPlatforms: [
+    "Burp Suite",
+    "Fortify WebInspect",
+    "Metasploit",
+    "Splunk",
+    "Wireshark",
+    "Postman",
+    "Jira",
+    "Confluence",
+    "VS Code"
+  ],
   softSkills: [
-    "Communication",
-    "Leadership",
-    "Problem Solving",
-    "Documentation",
-    "Interpersonal Skills"
+    "Technical Problem Solving",
+    "Cross-Functional Collaboration",
+    "Technical Documentation",
+    "Stakeholder Communication",
+    "Analytical Thinking",
+    "Continuous Learning"
   ]
 };
-
