@@ -1,13 +1,12 @@
 export const HERO = {
   blurb:
-    "Security Operations and Vulnerability Management professional with 4+ years at Deloitte supporting enterprise application security programs. Experienced with SAST/DAST, remediation coordination, and security reporting—plus Python automation to streamline workflows.",
+  "Currently a DevSecOps Engineer at Autodesk, bringing 4+ years of professional experience in application security and vulnerability management. Focused on software supply chain security, CI/CD security, security policy enforcement, and AI-driven automation to strengthen security throughout the software development lifecycle.",
   highlights: [
     { label: "Experience", value: "4+ yrs" },
-    { label: "Focus", value: "Vuln Mgmt | LLM/AI Sec | Automation" },
-    { label: "App Sec", value: "SAST/DAST/IAST/SCA | OWASP 10"},
-    { label: "Artificial Intelligence Security", value: "LLM/AI Security | OWASP LLM 10"},
-    { label: "Automation", value: "Python | AI" },
-    { label: "Software Development", value: "JavaScript & Java"}
+    { label: "Focus", value: "DevSecOps | AppSec | Supply Chain Security" },
+    { label: "Application Security", value: "SAST/DAST/IAST/SCA | OWASP Top 10" },
+    { label: "Security Tooling", value: "GHAS | Black Duck | Dependabot | Fortify" },
+    { label: "AI & Automation", value: "Python | LLM Security | MCP | AI Agents" },
+    { label: "Cloud & DevOps", value: "AWS | GitHub Enterprise | CI/CD" }
   ]
 };
-
